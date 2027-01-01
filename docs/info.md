@@ -9,4 +9,4 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-This project consists of gf180mcu infrastructure files
+This project consists of sky130 infrastructure files
